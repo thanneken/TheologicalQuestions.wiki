@@ -5,6 +5,8 @@ Also use the "Issues" feature for questions and suggestions that require discuss
 ## Complete New Chapters
 * Mary and Marianists
 * Global Christianity
+* Racial Theory and Racial Justice
 
 ## New Sections
-* Climate Change
+* Climate Change, Eco-Theology, and Eco-Feminism
+* Black Liberation Theology along with existing sections on Latin American and Women's Liberation
