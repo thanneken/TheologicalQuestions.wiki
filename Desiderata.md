@@ -17,3 +17,4 @@ Also use the "Issues" feature for questions and suggestions that require discuss
 
 ## Other ideas
 * Consider a "teacher edition" with footnotes. For example, what if a student asks, "What is the textbook referring to when it says the earliest written evidence of Israel is from 1250 BCE?" More detail when the textbook says "some scholars..." Answer key to exercises... What is the more complex argument about animal sacrifice... 
+* Book cover (6x9, title rotated 90°, perhaps using inculturation image)
