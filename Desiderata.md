@@ -8,7 +8,8 @@ Also use the "Issues" feature for questions and suggestions that require discuss
 * Racial theory and racial justice from a theological perspective
 
 ## New Sections
-* Climate Change, Eco-Theology, and Eco-Feminism
+* ~~Climate Change, Eco-Theology, and Eco-Feminism~~
+* ~~Polarization and Synodality~~
 * Black Liberation Theology along with existing sections on Latin American and Women's Liberation
 * What is the difference between theology and apologetics?
 
